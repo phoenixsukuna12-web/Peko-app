@@ -1,0 +1,11 @@
+#sky{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.modes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0}.modes input[type=number]{width:76px}
+.ring{position:relative;width:min(300px,80vw,55vh);margin:14px auto;aspect-ratio:1;display:grid;place-items:center;text-align:center;border-radius:50%;box-shadow:0 0 50px var(--lav)}
+.ring svg{position:absolute;inset:0;transform:rotate(-90deg)}.ring circle{fill:none;stroke:var(--card);stroke-width:2.2}.ring #arc{stroke:var(--sage);stroke-dasharray:100;stroke-linecap:round;transition:stroke-dashoffset .5s linear}.ring.rest #arc{stroke:var(--lav)}.ring>div{position:relative}
+.world{background:linear-gradient(140deg,var(--w),var(--card));min-width:140px;min-height:74px}.world[aria-pressed=true]{outline:3px solid var(--ink)}
+.enter{animation:enter .35s ease-out}@keyframes enter{from{opacity:0;transform:translateY(8px)}}
+button{transition:transform .15s,background .3s}button:active{transform:scale(.94)}
+.spark{position:fixed;width:7px;height:7px;border-radius:50%;background:var(--lav);pointer-events:none;animation:spark .7s forwards;z-index:20}@keyframes spark{to{transform:translate(var(--x),var(--y)) scale(0);opacity:0}}
+[data-m="Deep Focus"] #peko svg,[data-m="Long Study"] #peko svg{animation-duration:6s}[data-m="Short Sprint"] #peko svg{animation-duration:1.4s}[data-m=Custom] #peko svg{animation:sway 4s infinite}@keyframes sway{50%{transform:rotate(4deg)}}
+.still *{animation:none!important;transition:none!important}
+.zen nav,.zen .extra,.zen h1{display:none}.zen{padding-left:0}.zen main{padding-bottom:20px}.zen #peko{width:130px}

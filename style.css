@@ -1,0 +1,17 @@
+:root{--bg:#f3f6ef;--card:#fffdf8;--ink:#34423a;--soft:#718078;--sage:#8fae92;--lav:#c9bde6;color-scheme:light}
+[data-theme=dark]{--bg:#202824;--card:#2b352f;--ink:#eef2e8;--soft:#a8b6ac;--lav:#8f82b5;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 ui-rounded,"Nunito",system-ui,sans-serif}
+main{max-width:620px;margin:auto;padding:calc(18px + env(safe-area-inset-top)) 16px 110px}h1{margin:0;font-size:1.8rem}h2{font-size:1.15rem}small{color:var(--soft)}
+.card{background:var(--card);border-radius:22px;padding:14px 16px;margin:10px 0;box-shadow:0 8px 24px #3442361a}
+.row{display:flex;gap:10px;align-items:center}.grow{flex:1;min-width:0;overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit;border:0;border-radius:14px;padding:9px 14px;background:var(--bg)}button{cursor:pointer}.main{background:var(--sage);color:#17261c;font-weight:700}
+.tick{width:44px;height:44px;border-radius:50%;padding:0;border:3px solid;background:none}.done .tick{background:var(--c);animation:pop .4s}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;gap:4px;background:var(--card);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}nav button{background:none;flex:1;max-width:120px}nav .on{background:var(--lav)}
+.stage{text-align:center;background:radial-gradient(circle at 50% 70%,var(--lav),transparent 68%)}
+#peko{width:210px;cursor:pointer;background:none;padding:0}#peko svg{width:100%;overflow:visible;animation:breathe 3.5s ease-in-out infinite}
+.happy svg,.proud svg{animation:hop .7s 3!important}.excited svg,.playful svg{animation:dance .6s 5!important}.curious svg{animation:look 2s!important}.surprised svg{animation:pop .5s 2!important}
+.bar{height:10px;background:var(--bg);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--sage);transition:width .6s}
+.big{font-size:3.5rem;text-align:center;font-variant-numeric:tabular-nums}.days label{font-size:.85rem;margin-right:8px;white-space:nowrap}
+.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.heat b{aspect-ratio:1;border-radius:7px;background:var(--bg);font-size:.7rem;display:grid;place-items:center}
+@keyframes breathe{50%{transform:translateY(-5px) scale(1.02)}}@keyframes hop{50%{transform:translateY(-24px)}}@keyframes dance{25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}@keyframes look{30%{transform:translateX(-18px)}70%{transform:translateX(18px)}}@keyframes pop{50%{transform:scale(1.15)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
